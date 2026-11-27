@@ -1,0 +1,10 @@
+{
+  "name": "eternalis-reports",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manual, privacy-preserving ETERNALIS report publisher",
+  "main": "index.js",
+  "scripts": { "start": "node index.js", "test": "node --test report.test.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "discord.js": "^14.19.3" }
+}
